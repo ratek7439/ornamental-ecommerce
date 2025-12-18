@@ -1,0 +1,593 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fff;
+}
+
+/* Top Bar */
+.top-bar {
+  background: #c62828;
+  color: #fff;
+  text-align: center;
+  padding: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background: #000;
+  color: white;
+}
+
+.navbar a {
+  margin: 0 15px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Hero */
+.hero {
+  height: 70vh;
+  background: linear-gradient(to right, #f7e7ce, #fff);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 60px;
+  align-items: flex-start;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+/* Shop Now Button */
+.shop-btn {
+  display: inline-block;
+  padding: 12px 32px;
+  margin-top: 20px;
+  background-color: #000;
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.shop-btn:hover {
+  background-color: #333;
+}
+
+/* Categories */
+.categories {
+  display: flex;
+  justify-content: space-around;
+  padding: 60px 40px;
+}
+
+.category-box {
+  width: 220px;
+  height: 220px;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.category-box::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  border-radius: 10px;
+}
+
+.category-box span {
+  position: relative;
+  z-index: 2;
+}
+
+.category-box:hover {
+  transform: scale(1.05);
+}
+
+.ring { background-image: url("../images/ring.jpg"); }
+.earring { background-image: url("../images/earring.jpg"); }
+.necklace { background-image: url("../images/necklace.jpg"); }
+.gift { background-image: url("../images/gift.jpg"); }
+
+/* Products */
+.products {
+  padding: 40px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.product {
+  border: 1px solid #ddd;
+  padding: 15px;
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.product button {
+  background: black;
+  color: white;
+  padding: 8px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+/* Steps */
+.steps {
+  background: #f8f8f8;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.step-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.step {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+/* Footer */
+.footer {
+  background: black;
+  color: white;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 60px;
+}
+.shop-hero {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.shop-hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.shop-hero p {
+  max-width: 600px;
+  margin: auto;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.shop-filters {
+  padding: 30px 60px 10px;
+}
+.shop-filters input {
+  width: 320px;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-buttons button {
+  padding: 8px 18px;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+.filter-buttons .active {
+  background: black;
+  color: white;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  padding: 30px 60px;
+}
+/* ===== SHOP PRODUCT CARDS ===== */
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  padding: 40px 60px;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+}
+
+.product-image {
+  position: relative;
+  background: #f2f2f2;
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #c62828;
+  color: white;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.product-info {
+  padding: 18px;
+}
+
+.product-info h3 {
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.product-info button {
+  width: 100%;
+  padding: 10px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+/* EMPTY CART */
+.empty-cart {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.empty-box {
+  text-align: center;
+}
+
+.empty-box .icon {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.empty-box h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.empty-box p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.empty-box .btn {
+  padding: 12px 24px;
+  background: black;
+  color: white;
+  text-decoration: none;
+}
+
+/* FILLED CART */
+.cart-page {
+  padding: 40px 60px;
+}
+
+.cart-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+.cart-item img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 20px;
+}
+
+.cart-item h3 {
+  margin: 0 0 5px;
+}
+
+.cart-item .price {
+  font-weight: bold;
+}
+
+/* ORDER SUMMARY */
+.order-summary {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.order-summary h2 {
+  margin-bottom: 20px;
+}
+
+.order-summary .row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.order-summary .total {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.checkout-btn {
+  width: 100%;
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.continue {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+  text-decoration: none;
+  color: black;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+body {
+  background: #f2f5f9;
+}
+
+/* Center container */
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.auth-card {
+  background: white;
+  width: 360px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.auth-card h2 {
+  margin-bottom: 20px;
+}
+
+/* Tabs */
+.auth-tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.auth-tabs button,
+.auth-tabs a {
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: none;
+  text-decoration: none;
+  background: #e9eef5;
+  color: black;
+  font-size: 14px;
+  margin: 0 5px;
+}
+
+.auth-tabs .active {
+  background: #2563eb;
+  color: white;
+}
+
+/* Inputs */
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Forgot */
+.forgot {
+  display: block;
+  text-align: left;
+  font-size: 13px;
+  margin-bottom: 15px;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+/* Button */
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.auth-btn:hover {
+  background: #1e4ed8;
+}
+
+/* Bottom text */
+.bottom-text {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.bottom-text a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+body {
+  background: #f2f5f9;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Center container */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.auth-card {
+  background: white;
+  width: 360px;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+/* Password field */
+.password-field {
+  position: relative;
+}
+
+.password-field .toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Button */
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.auth-btn:hover {
+  background: #2563eb;
+}
+
+/* Bottom text */
+.bottom-text {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.bottom-text a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}

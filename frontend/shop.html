@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Shop Collection | Handmade Ornamentals</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+  <h2 class="logo">Handmade Ornamentals</h2>
+
+  <nav>
+    <a href="shop.html">Shop</a>
+    <a href="product.html?category=rings">Rings</a>
+    <a href="product.html?category=earrings">Earrings</a>
+    <a href="product.html?category=necklace">Necklaces</a>
+    <a href="product.html?category=gifts">Gifts</a>
+  </nav>
+</header>
+
+<!-- DARK SHOP HERO (THIS WAS MISSING) -->
+<section class="shop-hero">
+  <h1>SHOP COLLECTION</h1>
+  <p>
+    Explore premium handmade jewellery crafted with elegance,
+    tradition, and timeless beauty.
+  </p>
+</section>
+
+<!-- FILTERS -->
+<section class="shop-filters">
+  <input
+    type="text"
+    id="searchInput"
+    placeholder="Search jewellery by name..."
+  />
+
+  <div class="filter-buttons">
+    <button class="active" data-category="all">ALL</button>
+    <button data-category="rings">RINGS</button>
+    <button data-category="earrings">EARRINGS</button>
+    <button data-category="necklace">NECKLACES</button>
+    <button data-category="gifts">GIFTS</button>
+  </div>
+</section>
+
+<!-- PRODUCT GRID -->
+<section class="products-grid" id="productsGrid">
+  <!-- Products will be injected by JS -->
+</section>
+<!-- Footer -->
+  <footer class="footer">
+    <div>
+      <h3>Handmade Ornamentals</h3>
+      <p>Authentic handcrafted jewellery made with love.</p>
+    </div>
+
+    <div>
+      <h4>SHOP</h4>
+      <p>Rings</p>
+      <p>Earrings</p>
+      <p>Necklaces</p>
+      <p>Gifts</p>
+    </div>
+
+    <div>
+      <h4>FOLLOW US</h4>
+      <p>Instagram | Facebook | Twitter</p>
+    </div>
+  </footer>
+
+<script src="js/shop.js"></script>
+</body>
+</html>

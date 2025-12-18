@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h2 class="logo">GIVA Admin</h2>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="admin.html">Admin</a>
+  </nav>
+</header>
+
+<section class="products">
+  <h2>Add Product</h2>
+
+  <input id="name" placeholder="Product Name"><br><br>
+  <input id="price" type="number" placeholder="Price"><br><br>
+  <input id="image" placeholder="Image filename (e.g. necklace.jpg)"><br><br>
+  <input id="category" placeholder="Category"><br><br>
+  <textarea id="description" placeholder="Description"></textarea><br><br>
+
+  <button onclick="addProduct()">Add Product</button>
+</section>
+
+<section class="products">
+  <h2>All Products</h2>
+  <div class="product-grid" id="adminProductGrid"></div>
+</section>
+
+<select id="category">
+  <option value="rings">Rings</option>
+  <option value="earrings">Earrings</option>
+  <option value="necklace">Necklaces</option>
+  <option value="gifts">Gifts</option>
+</select>
+
+
+<script src="js/admin.js"></script>
+</body>
+</html>

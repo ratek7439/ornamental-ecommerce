@@ -1,0 +1,49 @@
+# Orchestrates frontend (Nginx) and backend (Node/Express) services
+version: "3.9"
+
+services:
+  backend:
+    build: ./backend
+    container_name: ornamental-backend
+    depends_on:
+      - mongo # Ensure database starts before backend
+    ports:
+      - "5000:5000" # Expose API so frontend JS calls to http://localhost:5000 keep working
+    environment:
+      - PORT=5000
+      # Connection string for MongoDB; by default points to the "mongo" service in this compose file.
+      # You can override this by defining MONGO_URI in a .env file or your shell.
+      - MONGO_URI=${MONGO_URI:-mongodb://mongo:27017/giva}
+    networks:
+      - ornamental-net
+
+  frontend:
+    build: ./frontend
+    container_name: ornamental-frontend
+    depends_on:
+      - backend
+    ports:
+      - "3000:80" # Visit http://localhost:8080
+    networks:
+      - ornamental-net
+    # Note: frontend JS still calls http://localhost:5000; ensure backend port above stays published.
+
+  mongo:
+    image: mongo:6
+    container_name: ornamental-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017" # Optional: expose MongoDB on host for local tools (Compass, mongosh, etc.)
+    volumes:
+      - mongo-data:/data/db # Persist MongoDB data across container restarts
+    networks:
+      - ornamental-net
+
+networks:
+  ornamental-net:
+    driver: bridge
+
+volumes:
+  mongo-data:
+    # Named volume for MongoDB data persistence
+

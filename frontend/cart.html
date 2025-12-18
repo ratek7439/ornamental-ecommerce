@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+
+<!-- EMPTY CART -->
+<section id="emptyCart" class="empty-cart">
+  <div class="empty-box">
+    <div class="icon">👜</div>
+    <h2>Your cart is empty</h2>
+    <p>Add some products to get started</p>
+    <a href="shop.html" class="btn">CONTINUE SHOPPING</a>
+  </div>
+</section>
+
+<!-- FILLED CART -->
+<section id="filledCart" class="cart-page">
+  <h1>SHOPPING CART</h1>
+
+  <div class="cart-container">
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="order-summary">
+      <h2>ORDER SUMMARY</h2>
+
+      <div class="row">
+        <span>Subtotal</span>
+        <span id="subtotal">₹0</span>
+      </div>
+
+      <div class="row">
+        <span>Shipping</span>
+        <span>FREE</span>
+      </div>
+
+      <hr>
+
+      <div class="row total">
+        <span>Total</span>
+        <span id="total">₹0</span>
+      </div>
+
+      <button class="checkout-btn">PROCEED TO CHECKOUT</button>
+      <a href="shop.html" class="continue">CONTINUE SHOPPING</a>
+    </div>
+  </div>
+</section>
+
+<script src="js/cart.js"></script>
+</body>
+</html>

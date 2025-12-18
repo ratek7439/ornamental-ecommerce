@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Silver Ring",
+    "price": 1999,
+    "image": "/images/ring.jpg",
+    "category": "rings"
+  },
+  {
+    "id": 2,
+    "name": "Gold Necklace",
+    "price": 2999,
+    "image": "/images/necklace.jpg",
+    "category": "necklace"
+  },
+  {
+    "id": 3,
+    "name": "Pearl Earrings",
+    "price": 1499,
+    "image": "/images/earring.jpg",
+    "category": "earrings"
+  }
+]
